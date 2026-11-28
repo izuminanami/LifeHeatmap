@@ -1,0 +1,13 @@
+{
+  "size": [1206, 2622],
+  "bg": ["#F59A4E", "#E0702A"],
+  "raw_dir": "raw",
+  "out_dir": ".",
+  "shots": [
+    {"raw": "0-widgets.png", "out": "1-widgets.png", "title": "毎日の記録が\nホーム画面で育つ", "sub": "歩数・睡眠をウィジェットでヒートマップに"},
+    {"raw": "1-home.png", "out": "2-home.png", "title": "手入力ゼロで\n自動で記録", "sub": "ヘルスケアと写真から、歩数・睡眠・写真を取得"},
+    {"raw": "2-color.png", "out": "3-color.png", "title": "好きな色に\nカスタマイズ", "sub": "選んだ色はウィジェットにも反映"},
+    {"raw": "0-widgets-dark.png", "out": "4-widgets-dark.png", "title": "ダークモードにも\n対応", "sub": "ホーム画面になじむウィジェット"},
+    {"raw": "3-onboarding.png", "out": "5-privacy.png", "title": "データは\n端末の中だけ", "sub": "外部に送信しません。広告もありません"}
+  ]
+}

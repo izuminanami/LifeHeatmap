@@ -49,8 +49,11 @@
 ヘルスケアや写真にデータがない端末では、各カードに「データがありません」と案内が表示されます。初回起動時の「アクセスを許可してはじめる」から許可を求めます。
 ログインは不要です。
 
-## スクリーンショット（6.9インチ 1320×2868）
-1. 1-home.png（ホーム）
-2. 2-color.png（色の変更）
-3. 3-onboarding.png（初回の説明）
-4. 4-home-dark.png（ダークモード）
+## スクリーンショット（6.3インチ 1206×2622）
+1. 1-widgets.png（ホーム画面のウィジェット）
+2. 2-home.png（ホーム）
+3. 3-color.png（色の変更）
+4. 4-widgets-dark.png（ダークモードのウィジェット）
+5. 5-privacy.png（初回の説明・プライバシー）
+
+生成: `python3 store/storeshots.py store/screenshots/shots.json`（Pillow が必要。見出しは shots.json、元画像は raw/）
