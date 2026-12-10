@@ -14,6 +14,7 @@ struct LifeHeatmapApp: App {
         SharedStore.demoMode = false
         #endif
         _model = State(initialValue: AppModel())
+        AdMob.start()
     }
 
     var body: some Scene {

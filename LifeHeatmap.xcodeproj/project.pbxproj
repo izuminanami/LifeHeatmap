@@ -9,6 +9,7 @@
 /* Begin PBXBuildFile section */
 		07A43CFB61630EF819EA99E9 /* HeatmapGrid.swift in Sources */ = {isa = PBXBuildFile; fileRef = 454EE01F297BDB8DAB1F24E8 /* HeatmapGrid.swift */; };
 		18F4B62721AF6D5E061FC61F /* SharedStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8851B724FEAADEDF87C3ADC3 /* SharedStore.swift */; };
+		19C768CA8BB86DF77BA463E1 /* AdBanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AC5497081D8C0307F40FDEE /* AdBanner.swift */; };
 		245E21F9FC826116914DAF6D /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABA4C514F1AEC3AE9175E8C6 /* HomeView.swift */; };
 		297D6514167D8B42942FD84C /* HeatmapModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 779AB014A943B773B4077B68 /* HeatmapModelTests.swift */; };
 		29F7DFD68699B612510D0056 /* WidgetRenderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF33B3DEE015AFB5529AEF58 /* WidgetRenderTests.swift */; };
@@ -19,6 +20,7 @@
 		4E0CB4958D32205C08A4BDC4 /* HeatmapModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47A0D539F16C7FBDED30A364 /* HeatmapModel.swift */; };
 		514BD31710E5B2CDEC4507D5 /* DemoData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C088AECB6BD7226C5C6C005 /* DemoData.swift */; };
 		5CDDF7D86A75C5F656AB189D /* HeatmapWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 9DAECD91E4380C8CA0130C16 /* HeatmapWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		6804EDF4EC32B38B22D2A104 /* GoogleMobileAds in Frameworks */ = {isa = PBXBuildFile; productRef = A0C715734280077A1CAB95FD /* GoogleMobileAds */; };
 		71D4DC6AA3B53F6B98E922E7 /* ThemeColor.swift in Sources */ = {isa = PBXBuildFile; fileRef = A67922DDA865D6F31C48CDB7 /* ThemeColor.swift */; };
 		75046B726E3CDCD0A2E0A582 /* MetricDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00C77CB005DD9037CC1CF527 /* MetricDataSource.swift */; };
 		7B737D5003185B5644B24425 /* HeatmapModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47A0D539F16C7FBDED30A364 /* HeatmapModel.swift */; };
@@ -79,6 +81,7 @@
 		01A4854732D5EDF033CAF2B9 /* HeatmapWidgetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeatmapWidgetView.swift; sourceTree = "<group>"; };
 		084926CE5C37E3F646CF9B23 /* ThemeSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeSettingsView.swift; sourceTree = "<group>"; };
 		14BE2F1A4B901D7D1A4D071F /* LifeHeatmap.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = LifeHeatmap.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2AC5497081D8C0307F40FDEE /* AdBanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdBanner.swift; sourceTree = "<group>"; };
 		40B945027495A27F0996BAA9 /* WidgetRenderTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = WidgetRenderTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		4466BCDD1DE6F10F4F4DC81D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		454EE01F297BDB8DAB1F24E8 /* HeatmapGrid.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeatmapGrid.swift; sourceTree = "<group>"; };
@@ -102,6 +105,17 @@
 		EDB469F7BE341E6929D783C1 /* HeatmapWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeatmapWidget.swift; sourceTree = "<group>"; };
 		F86E2EE575D5F46B2BE2849C /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		53D1118B1062C88F2DC0B506 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6804EDF4EC32B38B22D2A104 /* GoogleMobileAds in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
 		1E9E6DB51F503A8BE394E971 /* Shared */ = {
@@ -141,6 +155,7 @@
 		88DCCACD25881A9747991B7C /* App */ = {
 			isa = PBXGroup;
 			children = (
+				2AC5497081D8C0307F40FDEE /* AdBanner.swift */,
 				4466BCDD1DE6F10F4F4DC81D /* Assets.xcassets */,
 				ABA4C514F1AEC3AE9175E8C6 /* HomeView.swift */,
 				BF67DD1B86F7E5567FBB1349 /* Info.plist */,
@@ -211,6 +226,7 @@
 			buildPhases = (
 				918BF5DEB81F3EA9FE49EC58 /* Sources */,
 				131EE6E06929611143B561BC /* Resources */,
+				53D1118B1062C88F2DC0B506 /* Frameworks */,
 				52E646F4C3DF03635ECA1101 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
@@ -220,6 +236,7 @@
 			);
 			name = LifeHeatmap;
 			packageProductDependencies = (
+				A0C715734280077A1CAB95FD /* GoogleMobileAds */,
 			);
 			productName = LifeHeatmap;
 			productReference = 14BE2F1A4B901D7D1A4D071F /* LifeHeatmap.app */;
@@ -296,6 +313,9 @@
 			);
 			mainGroup = 5B68D2CD06D31984054E467D;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				17640145964F306261B969FF /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = CE0959F5CE7B3A7E20206D5A /* Products */;
 			projectDirPath = "";
@@ -342,6 +362,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				19C768CA8BB86DF77BA463E1 /* AdBanner.swift in Sources */,
 				514BD31710E5B2CDEC4507D5 /* DemoData.swift in Sources */,
 				F2AB2F8913D92B00F34AFE85 /* HeatmapGrid.swift in Sources */,
 				4E0CB4958D32205C08A4BDC4 /* HeatmapModel.swift in Sources */,
@@ -439,7 +460,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				CODE_SIGN_STYLE = Automatic;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 3;
+				CURRENT_PROJECT_VERSION = 4;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEVELOPMENT_TEAM = GBVLR8PRV8;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -459,7 +480,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				MARKETING_VERSION = 1.0.1;
+				MARKETING_VERSION = 1.1.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -475,6 +496,8 @@
 		2255FF647DB68142FB88B5AB /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				ADMOB_APP_ID = "ca-app-pub-3453173920554262~8622351079";
+				ADMOB_BANNER_ID = "ca-app-pub-3453173920554262/5205850244";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_ENTITLEMENTS = App/LifeHeatmap.entitlements;
@@ -541,7 +564,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				CODE_SIGN_STYLE = Automatic;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 3;
+				CURRENT_PROJECT_VERSION = 4;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = GBVLR8PRV8;
 				ENABLE_NS_ASSERTIONS = NO;
@@ -555,7 +578,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				MARKETING_VERSION = 1.0.1;
+				MARKETING_VERSION = 1.1.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -637,6 +660,8 @@
 		FA91109C6780BBC9C00FBC50 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				ADMOB_APP_ID = "ca-app-pub-3453173920554262~8622351079";
+				ADMOB_BANNER_ID = "ca-app-pub-3940256099942544/2934735716";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_ENTITLEMENTS = App/LifeHeatmap.entitlements;
@@ -718,6 +743,25 @@
 			defaultConfigurationName = Debug;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		17640145964F306261B969FF /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/googleads/swift-package-manager-google-mobile-ads.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.3.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A0C715734280077A1CAB95FD /* GoogleMobileAds */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 17640145964F306261B969FF /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */;
+			productName = GoogleMobileAds;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = B662A3C21D2276B530E44004 /* Project object */;
 }

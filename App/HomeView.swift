@@ -40,6 +40,7 @@ struct HomeView: View {
             .refreshable { await model.refresh() }
             .task { await model.refresh() }
             .sheet(isPresented: $showTheme) { ThemeSettingsView() }
+            .safeAreaInset(edge: .bottom, spacing: 0) { AdBanner() }
         }
     }
 }
